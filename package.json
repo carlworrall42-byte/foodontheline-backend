@@ -8,6 +8,6 @@
   "dependencies": {
     "express": "^4.19.2",
     "twilio": "^5.0.0",
-    "resend": "^3.2.0"
+    "resend": "^6.43.1"
   }
 }
